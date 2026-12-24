@@ -6,7 +6,7 @@ A Lean 4 formalization of the exact anti-Ramsey classification for odd linear fo
 
 **[Download the AI-assisted working draft (PDF)](Odd-Linear-Forests-AI-Assisted-Working-Draft.pdf)**
 
-AI-assisted working draft (author’s personal proof review pending); not a final author-checked paper. The Lean theorem is verified separately.
+AI-assisted working draft (author’s personal proof review pending); not a final author-checked paper. This version has not undergone human review. The Lean theorem is verified separately.
 
 A list `F : List Nat` records the numbers of vertices in the paths. Set `N = F.sum`, `q = F.length`, and `b = (N-q)/2-1`. For every `q ≥ 2`, every list of odd orders at least three, and every `n ≥ N`, the maximum number of colors of a coloring of the complete graph on `n` vertices avoiding a rainbow copy of `F` is
 
