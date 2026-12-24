@@ -1,11 +1,11 @@
 # Anti-Ramsey numbers of odd linear forests
 
-A Lean 4 formalization of the exact anti-Ramsey classification for odd linear forests. Only the formal development and proof documentation are included; no manuscript is included.
+A Lean 4 formalization of the exact anti-Ramsey classification for odd linear forests. Only the formal development and proof documentation are included; no manuscript is included. The downloadable source archive is unchanged; this online README uses GitHub-compatible mathematical formatting.
 
 A list `F : List Nat` records the numbers of vertices in the paths. Set `N = F.sum`, `q = F.length`, and `b = (N-q)/2-1`. For every `q ≥ 2`, every list of odd orders at least three, and every `n ≥ N`, the maximum number of colors of a coloring of the complete graph on `n` vertices avoiding a rainbow copy of `F` is
 
 $$
-1+\max\left\{\binom{N-2}{2},\;bn-\binom{b+1}{2}\right\}.
+1+\max(\binom{N-2}{2}, bn-\binom{b+1}{2}).
 $$
 
 ## Statement and proof
