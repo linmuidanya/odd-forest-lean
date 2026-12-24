@@ -1,0 +1,11 @@
+name = "odd_forest_lean"
+version = "0.1.0"
+defaultTargets = ["OddForest"]
+
+[[require]]
+name = "even_forest_lean"
+git = "https://github.com/linmuidanya/even-forest-lean.git"
+rev = "9a969f527ebd725c7401e3369b31a91b4520e416"
+
+[[lean_lib]]
+name = "OddForest"

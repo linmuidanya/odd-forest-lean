@@ -1,0 +1,16 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"url": "https://github.com/linmuidanya/even-forest-lean.git",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "9a969f527ebd725c7401e3369b31a91b4520e416",
+   "name": "even_forest_lean",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "9a969f527ebd725c7401e3369b31a91b4520e416",
+   "inherited": false,
+   "configFile": "lakefile.toml"}],
+ "name": "odd_forest_lean",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
